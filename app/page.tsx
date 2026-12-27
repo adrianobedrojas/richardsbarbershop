@@ -97,6 +97,15 @@ export default function Home() {
               </div>
             ))}
           </div>
+          <aside className="shave-guide" aria-labelledby="shave-guide-title">
+            <div>
+              <h3 id="shave-guide-title">Hitting the gym after your shave?</h3>
+              <p>If your neck gets irritated after a close shave, let us know before we start.</p>
+            </div>
+            <a href="https://www.agelessence.com/recovery/shave-before-or-after-the-gym">
+              Shaving tips from Agelessence <span aria-hidden="true">↗</span>
+            </a>
+          </aside>
         </div>
       </section>
 
